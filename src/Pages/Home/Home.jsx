@@ -7,6 +7,7 @@ import Stats from "../Stats/Stats";
 import OurService from "../OurServices/OurService";
 import OurProduct from "../OurProduct/OurProduct";
 import Cta from "../CTA/Cta";
+import Testimonial from "../Testimonial/Testimonial";
 const SLIDES = [
   {
     image: "https://images.pexels.com/photos/19972937/pexels-photo-19972937.jpeg",
@@ -101,7 +102,9 @@ export default function Home() {
     <Stats/>
     <OurService/>
   <OurProduct/>
+    <Testimonial/>
   <Cta/>
+
     </>
   );
 }
