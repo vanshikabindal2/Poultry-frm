@@ -1,0 +1,161 @@
+@import url("https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@700;800&family=Sen:wght@400&display=swap");
+
+.bigtasty-about {
+  --bigtasty-green: #1d4a14;
+  --bigtasty-lime: #8cc63f;
+  --bigtasty-yellow: #f7cf1f;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 70px 24px;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  font-family: "Sen", sans-serif;
+  color: #5a5a5a;
+}
+
+/* Text side */
+.bigtasty-tagline {
+  display: inline-block;
+  margin-bottom: 6px;
+  font-family: "Caveat", cursive;
+  font-size: 2.2rem;
+  color: var(--bigtasty-lime);
+}
+
+.bigtasty-title {
+  margin-bottom: 28px;
+  font-family: "Inter", sans-serif;
+  font-weight: 800;
+  font-size: clamp(2rem, 4.2vw, 2.9rem);
+  line-height: 1.2;
+  color: var(--bigtasty-green);
+}
+
+.bigtasty-lead {
+  margin-bottom: 26px;
+  font-size: 1.15rem;
+}
+
+.bigtasty-list {
+  display: grid;
+  gap: 18px;
+  margin-bottom: 34px;
+  list-style: none;
+}
+
+.bigtasty-item {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.bigtasty-check {
+  flex: none;
+  width: 30px;
+  height: 30px;
+  margin-top: 6px;
+}
+
+.bigtasty-btn {
+  display: inline-block;
+  padding: 20px 30px;
+  border-radius: 50px;
+  background: var(--bigtasty-yellow);
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--bigtasty-green);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.bigtasty-btn:hover {
+  transform: translateY(-4px) scale(1.04);
+  box-shadow: 0 10px 20px rgba(247, 207, 31, 0.45);
+}
+
+/* Image side */
+.bigtasty-visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.bigtasty-blob {
+  width: min(100%, 500px);
+  aspect-ratio: 1 / 0.95;
+  overflow: hidden;
+  border-radius: 55% 45% 40% 60% / 45% 55% 45% 55%;
+  animation: bigtasty-morph 9s ease-in-out infinite;
+}
+
+.bigtasty-blob img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  animation: bigtasty-float 6s ease-in-out infinite;
+}
+
+.bigtasty-strokes {
+  position: absolute;
+  left: -10px;
+  bottom: -30px;
+  width: 130px;
+  height: 130px;
+}
+
+.bigtasty-strokes span {
+  position: absolute;
+  height: 12px;
+  border-radius: 10px;
+  background: var(--bigtasty-yellow);
+  animation: bigtasty-pulse 2.4s ease-in-out infinite;
+}
+.bigtasty-strokes span:nth-child(1) { width: 70px; top: 8px;  left: 0;    transform: rotate(-5deg); }
+.bigtasty-strokes span:nth-child(2) { width: 62px; top: 52px; left: 22px; transform: rotate(-35deg); animation-delay: 0.25s; }
+.bigtasty-strokes span:nth-child(3) { width: 62px; top: 94px; left: 62px; transform: rotate(-65deg); animation-delay: 0.5s; }
+
+/* Animations */
+.bigtasty-reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  animation: bigtasty-rise 0.7s ease forwards;
+}
+.bigtasty-d1 { animation-delay: 0.1s; }
+.bigtasty-d2 { animation-delay: 0.25s; }
+.bigtasty-d3 { animation-delay: 0.4s; }
+.bigtasty-d4 { animation-delay: 0.55s; }
+.bigtasty-d5 { animation-delay: 0.7s; }
+.bigtasty-d6 { animation-delay: 0.85s; }
+
+.bigtasty-visual.bigtasty-reveal {
+  transform: scale(0.85);
+  animation-delay: 0.3s;
+}
+
+@keyframes bigtasty-rise {
+  to { opacity: 1; transform: none; }
+}
+@keyframes bigtasty-morph {
+  0%, 100% { border-radius: 55% 45% 40% 60% / 45% 55% 45% 55%; }
+  50%      { border-radius: 45% 55% 60% 40% / 55% 45% 55% 45%; }
+}
+@keyframes bigtasty-float {
+  0%, 100% { transform: scale(1.06) translateY(0); }
+  50%      { transform: scale(1.06) translateY(-8px); }
+}
+@keyframes bigtasty-pulse {
+  50% { opacity: 0.45; }
+}
+
+/* Mobile */
+@media (max-width: 860px) {
+  .bigtasty-about { grid-template-columns: 1fr; padding: 40px 20px; }
+  .bigtasty-visual { order: -1; }
+}

@@ -1,0 +1,278 @@
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Roboto:wght@400&display=swap");
+
+.service {
+  --main: #214517;
+  --ink: #161616;
+  --text: #666;
+  --line: #e8e8e8;
+  --gap: 30px;
+  --r: 24px;
+  --notch-w: 86px;
+  --notch-h: 78px;
+
+  background: linear-gradient(135deg, #2f6420 0%, #214517 45%, #12290c 100%);
+  position: relative;
+  overflow: hidden;
+  border-radius: 0 0 32px 32px;
+  padding: 70px 20px 190px;
+  font-family: "Roboto", sans-serif;
+}
+.service *,
+.service *::before,
+.service *::after {
+  box-sizing: border-box;
+}
+.service__wrap {
+  position: relative;
+  z-index: 1;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+/* hen pattern along the bottom (inline SVG, no image file needed) */
+.service::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 120px;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22560%22 height=%22104%22 viewBox=%220 0 560 104%22%3E%3Cg transform=%22translate(6 0) scale(1 1)%22%3E%3Cg id=%22legs%22 stroke=%22%23f0c24f%22 stroke-width=%223%22 stroke-linecap=%22round%22 fill=%22none%22 opacity=%22.5%22%3E%3Cpath d=%22M50 84V97M44 98H56M64 82V97M58 98H70%22/%3E%3C/g%3E%3Cg transform=%22rotate(0 45 62)%22%3E%3Cpath fill=%22%23d6ecb8%22 opacity=%22.22%22 d=%22M13 57C15 37 40 30 58 38C65 30 68 24 76 24C87 24 90 36 85 42C93 50 90 70 70 80C50 90 22 84 13 57Z%22/%3E%3Cpath fill=%22%23d6ecb8%22 opacity=%22.22%22 d=%22M15 54C4 46 1 33 6 22C14 28 21 38 23 49Z%22/%3E%3Cpath fill=%22%23d6ecb8%22 opacity=%22.16%22 d=%22M16 60C3 58 -3 48 -2 38C8 40 16 46 20 54Z%22/%3E%3Cpath fill=%22none%22 stroke=%22%23d6ecb8%22 stroke-width=%222%22 opacity=%22.35%22 d=%22M30 56C40 47 57 49 63 60C54 69 39 69 30 56Z%22/%3E%3Ccircle cx=%2280%22 cy=%2230%22 r=%229%22 fill=%22%23d6ecb8%22 opacity=%22.22%22/%3E%3Cg fill=%22%23f0c24f%22 opacity=%22.55%22%3E%3Ccircle cx=%2276%22 cy=%2219%22 r=%224%22/%3E%3Ccircle cx=%2281%22 cy=%2217%22 r=%224%22/%3E%3Ccircle cx=%2286%22 cy=%2220%22 r=%223.5%22/%3E%3Cpath d=%22M88 29L98 33L88 36Z%22/%3E%3C/g%3E%3Ccircle cx=%2282%22 cy=%2228%22 r=%221.8%22 fill=%22%2312290c%22 opacity=%22.5%22/%3E%3C/g%3E%3C/g%3E%3Cg transform=%22translate(260 0) scale(-1 1)%22%3E%3Cg id=%22legs%22 stroke=%22%23f0c24f%22 stroke-width=%223%22 stroke-linecap=%22round%22 fill=%22none%22 opacity=%22.5%22%3E%3Cpath d=%22M50 84V97M44 98H56M64 82V97M58 98H70%22/%3E%3C/g%3E%3Cg transform=%22rotate(14 45 62)%22%3E%3Cpath fill=%22%23d6ecb8%22 opacity=%22.22%22 d=%22M13 57C15 37 40 30 58 38C65 30 68 24 76 24C87 24 90 36 85 42C93 50 90 70 70 80C50 90 22 84 13 57Z%22/%3E%3Cpath fill=%22%23d6ecb8%22 opacity=%22.22%22 d=%22M15 54C4 46 1 33 6 22C14 28 21 38 23 49Z%22/%3E%3Cpath fill=%22%23d6ecb8%22 opacity=%22.16%22 d=%22M16 60C3 58 -3 48 -2 38C8 40 16 46 20 54Z%22/%3E%3Cpath fill=%22none%22 stroke=%22%23d6ecb8%22 stroke-width=%222%22 opacity=%22.35%22 d=%22M30 56C40 47 57 49 63 60C54 69 39 69 30 56Z%22/%3E%3Ccircle cx=%2280%22 cy=%2230%22 r=%229%22 fill=%22%23d6ecb8%22 opacity=%22.22%22/%3E%3Cg fill=%22%23f0c24f%22 opacity=%22.55%22%3E%3Ccircle cx=%2276%22 cy=%2219%22 r=%224%22/%3E%3Ccircle cx=%2281%22 cy=%2217%22 r=%224%22/%3E%3Ccircle cx=%2286%22 cy=%2220%22 r=%223.5%22/%3E%3Cpath d=%22M88 29L98 33L88 36Z%22/%3E%3C/g%3E%3Ccircle cx=%2282%22 cy=%2228%22 r=%221.8%22 fill=%22%2312290c%22 opacity=%22.5%22/%3E%3C/g%3E%3C/g%3E%3Cg transform=%22translate(290 10.0) scale(0.9 0.9)%22%3E%3Cg id=%22legs%22 stroke=%22%23f0c24f%22 stroke-width=%223%22 stroke-linecap=%22round%22 fill=%22none%22 opacity=%22.5%22%3E%3Cpath d=%22M50 84V97M44 98H56M64 82V97M58 98H70%22/%3E%3C/g%3E%3Cg transform=%22rotate(0 45 62)%22%3E%3Cpath fill=%22%23d6ecb8%22 opacity=%22.22%22 d=%22M13 57C15 37 40 30 58 38C65 30 68 24 76 24C87 24 90 36 85 42C93 50 90 70 70 80C50 90 22 84 13 57Z%22/%3E%3Cpath fill=%22%23d6ecb8%22 opacity=%22.22%22 d=%22M15 54C4 46 1 33 6 22C14 28 21 38 23 49Z%22/%3E%3Cpath fill=%22%23d6ecb8%22 opacity=%22.16%22 d=%22M16 60C3 58 -3 48 -2 38C8 40 16 46 20 54Z%22/%3E%3Cpath fill=%22none%22 stroke=%22%23d6ecb8%22 stroke-width=%222%22 opacity=%22.35%22 d=%22M30 56C40 47 57 49 63 60C54 69 39 69 30 56Z%22/%3E%3Ccircle cx=%2280%22 cy=%2230%22 r=%229%22 fill=%22%23d6ecb8%22 opacity=%22.22%22/%3E%3Cg fill=%22%23f0c24f%22 opacity=%22.55%22%3E%3Ccircle cx=%2276%22 cy=%2219%22 r=%224%22/%3E%3Ccircle cx=%2281%22 cy=%2217%22 r=%224%22/%3E%3Ccircle cx=%2286%22 cy=%2220%22 r=%223.5%22/%3E%3Cpath d=%22M88 29L98 33L88 36Z%22/%3E%3C/g%3E%3Ccircle cx=%2282%22 cy=%2228%22 r=%221.8%22 fill=%22%2312290c%22 opacity=%22.5%22/%3E%3C/g%3E%3C/g%3E%3Cg transform=%22translate(524.5 5.0) scale(-0.95 0.95)%22%3E%3Cg id=%22legs%22 stroke=%22%23f0c24f%22 stroke-width=%223%22 stroke-linecap=%22round%22 fill=%22none%22 opacity=%22.5%22%3E%3Cpath d=%22M50 84V97M44 98H56M64 82V97M58 98H70%22/%3E%3C/g%3E%3Cg transform=%22rotate(12 45 62)%22%3E%3Cpath fill=%22%23d6ecb8%22 opacity=%22.22%22 d=%22M13 57C15 37 40 30 58 38C65 30 68 24 76 24C87 24 90 36 85 42C93 50 90 70 70 80C50 90 22 84 13 57Z%22/%3E%3Cpath fill=%22%23d6ecb8%22 opacity=%22.22%22 d=%22M15 54C4 46 1 33 6 22C14 28 21 38 23 49Z%22/%3E%3Cpath fill=%22%23d6ecb8%22 opacity=%22.16%22 d=%22M16 60C3 58 -3 48 -2 38C8 40 16 46 20 54Z%22/%3E%3Cpath fill=%22none%22 stroke=%22%23d6ecb8%22 stroke-width=%222%22 opacity=%22.35%22 d=%22M30 56C40 47 57 49 63 60C54 69 39 69 30 56Z%22/%3E%3Ccircle cx=%2280%22 cy=%2230%22 r=%229%22 fill=%22%23d6ecb8%22 opacity=%22.22%22/%3E%3Cg fill=%22%23f0c24f%22 opacity=%22.55%22%3E%3Ccircle cx=%2276%22 cy=%2219%22 r=%224%22/%3E%3Ccircle cx=%2281%22 cy=%2217%22 r=%224%22/%3E%3Ccircle cx=%2286%22 cy=%2220%22 r=%223.5%22/%3E%3Cpath d=%22M88 29L98 33L88 36Z%22/%3E%3C/g%3E%3Ccircle cx=%2282%22 cy=%2228%22 r=%221.8%22 fill=%22%2312290c%22 opacity=%22.5%22/%3E%3C/g%3E%3C/g%3E%3Cg fill=%22%23f0c24f%22 opacity=%22.45%22%3E%3Ccircle cx=%22125%22 cy=%2270%22 r=%222%22/%3E%3Ccircle cx=%22133%22 cy=%2282%22 r=%222%22/%3E%3Ccircle cx=%22250%22 cy=%2266%22 r=%222%22/%3E%3Ccircle cx=%22262%22 cy=%2280%22 r=%222%22/%3E%3Ccircle cx=%22385%22 cy=%2272%22 r=%222%22/%3E%3Ccircle cx=%22392%22 cy=%2284%22 r=%222%22/%3E%3Ccircle cx=%22520%22 cy=%2270%22 r=%222%22/%3E%3Ccircle cx=%22530%22 cy=%2284%22 r=%222%22/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-position: 0 100%;
+  background-size: auto 104px;
+}
+
+/* heading row */
+.service__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px;
+  margin-bottom: 46px;
+}
+.service__tag {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 14px;
+  color: #fff;
+  font-family: "Oswald", sans-serif;
+  font-size: 18px;
+}
+.service__tag::before {
+  content: "";
+  width: 50px;
+  height: 2px;
+  background: #fff;
+}
+.service__title {
+  max-width: 620px;
+  margin: 0;
+  color: #fff;
+  font-family: "Oswald", sans-serif;
+  font-weight: 600;
+  font-size: clamp(34px, 5vw, 64px);
+  line-height: 1.05;
+}
+.service__arrows {
+  display: flex;
+  gap: 10px;
+  padding-bottom: 10px;
+}
+.service__arrows button {
+  width: 60px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  background: transparent;
+  color: #fff;
+  border: 1px solid #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+.service__arrows button:hover {
+  background: #fff;
+  color: var(--main);
+}
+.service__arrows svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* slider */
+.service__viewport {
+  overflow: hidden;
+}
+.service__track {
+  display: flex;
+  gap: var(--gap);
+  transition: transform 0.6s cubic-bezier(0.4, 0.1, 0.2, 1);
+}
+.service__card {
+  --per: 3;
+  position: relative;
+  flex: 0 0 calc((100% - var(--gap) * (var(--per) - 1)) / var(--per));
+  min-height: 440px;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 20px 0;
+  isolation: isolate;
+}
+.service__thumb {
+  height: 272px;
+  border-radius: 20px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #e9dfd2, #c9b79f);
+}
+.service__thumb img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.6s;
+}
+.service__card:hover .service__thumb img {
+  transform: scale(1.05);
+}
+
+.service__cat {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 22px;
+  font-size: 14px;
+  color: var(--text);
+}
+.service__cat::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--main);
+}
+.service__card h3 {
+  margin: 10px 0 22px;
+  font-family: "Oswald", sans-serif;
+  font-weight: 500;
+  font-size: 24px;
+  color: var(--ink);
+}
+.service__card hr {
+  width: calc(100% - var(--notch-w) + 40px);
+  margin: 0 0 18px;
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+.service__card p {
+  max-width: calc(100% - var(--notch-w) - 10px);
+  margin: 0;
+  padding-bottom: 26px;
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--text);
+}
+
+/* card shape: white background with a real cut-out (transparent) at bottom-right,
+   so the section gradient shows through perfectly */
+.service__card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: var(--r);
+  background: #fff;
+  --m: linear-gradient(#000, #000);
+  --out: radial-gradient(circle at 0 0, #000 var(--r), transparent calc(var(--r) + 0.5px));
+  --in: radial-gradient(circle at 100% 100%, transparent var(--r), #000 calc(var(--r) + 0.5px));
+  -webkit-mask-image: var(--m), var(--m), var(--out), var(--m), var(--m), var(--out), var(--in);
+          mask-image: var(--m), var(--m), var(--out), var(--m), var(--m), var(--out), var(--in);
+  -webkit-mask-repeat: no-repeat;
+          mask-repeat: no-repeat;
+  -webkit-mask-size:
+    100% calc(100% - var(--notch-h) - var(--r)),
+    calc(100% - var(--r)) var(--r),
+    var(--r) var(--r),
+    calc(100% - var(--notch-w)) calc(100% - var(--r)),
+    calc(100% - var(--notch-w) - var(--r)) var(--r),
+    var(--r) var(--r),
+    var(--r) var(--r);
+          mask-size:
+    100% calc(100% - var(--notch-h) - var(--r)),
+    calc(100% - var(--r)) var(--r),
+    var(--r) var(--r),
+    calc(100% - var(--notch-w)) calc(100% - var(--r)),
+    calc(100% - var(--notch-w) - var(--r)) var(--r),
+    var(--r) var(--r),
+    var(--r) var(--r);
+  -webkit-mask-position:
+    0 0,
+    0 calc(100% - var(--notch-h)),
+    100% calc(100% - var(--notch-h)),
+    0 0,
+    0 100%,
+    calc(100% - var(--notch-w)) 100%,
+    calc(100% - var(--notch-w) + var(--r)) calc(100% - var(--notch-h) + var(--r));
+          mask-position:
+    0 0,
+    0 calc(100% - var(--notch-h)),
+    100% calc(100% - var(--notch-h)),
+    0 0,
+    0 100%,
+    calc(100% - var(--notch-w)) 100%,
+    calc(100% - var(--notch-w) + var(--r)) calc(100% - var(--notch-h) + var(--r));
+}
+
+.service__go {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  z-index: 2;
+  width: 56px;
+  height: 56px;
+  display: grid;
+  place-items: center;
+  background: #fff;
+  color: var(--ink);
+  border-radius: 50%;
+  transition: 0.3s;
+}
+.service__go svg {
+  width: 20px;
+  height: 20px;
+  transition: transform 0.3s;
+}
+.service__card:hover .service__go,
+.service__go:focus-visible {
+  background: var(--ink);
+  color: #fff;
+}
+.service__card:hover .service__go svg {
+  transform: translateX(3px);
+}
+
+/* responsive */
+@media (max-width: 991px) {
+  .service__card { --per: 2; }
+}
+@media (max-width: 640px) {
+  .service__card { --per: 1; }
+  .service__head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .service__arrows button {
+    width: 50px;
+    height: 46px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .service__track,
+  .service__thumb img,
+  .service__go,
+  .service__go svg {
+    transition: none;
+  }
+}

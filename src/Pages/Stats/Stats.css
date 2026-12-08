@@ -1,0 +1,106 @@
+@import url("https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@400;600;700&display=swap");
+
+.stats {
+  --green: #214517;
+  --lime: #7ac70c;
+  --yellow: #f7c922;
+  --text: #222;
+  --muted: #666;
+
+  font-family: "Inter", sans-serif;
+  color: var(--text);
+  background: #fff;
+  padding: 60px 20px 80px;
+  text-align: center;
+}
+
+.stats *,
+.stats *::before,
+.stats *::after {
+  box-sizing: border-box;
+}
+
+.stats__tag {
+  font-family: "Caveat", cursive;
+  font-size: 32px;
+  color: var(--lime);
+  margin: 0;
+}
+
+.stats__title {
+  font-size: clamp(26px, 4vw, 38px);
+  font-weight: 700;
+  color: var(--green);
+  max-width: 760px;
+  margin: 8px auto 24px;
+  line-height: 1.25;
+}
+
+.stats__sub {
+  color: var(--muted);
+  margin: 0 0 70px;
+}
+
+.stats__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+  justify-items: center;
+}
+
+.stats__item {
+  position: relative;
+  width: 230px;
+  height: 240px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.stats__blob {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.stats__spark {
+  position: absolute;
+  top: -14px;
+  left: -18px;
+  width: 46px;
+  height: 46px;
+  z-index: 2;
+}
+
+.stats__num,
+.stats__label {
+  position: relative;
+  z-index: 1;
+}
+
+.stats__num {
+  font-size: 46px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.stats__label {
+  font-size: 17px;
+  font-weight: 600;
+  margin-top: 6px;
+}
+
+@media (max-width: 600px) {
+  .stats {
+    padding: 40px 16px 60px;
+  }
+  .stats__sub {
+    margin-bottom: 50px;
+  }
+}

@@ -1,0 +1,239 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Nunito+Sans:wght@400;600;700&display=swap");
+
+.ps {
+  --ps-bg: #ffffff;
+  --ps-ink: #14361f;
+  --ps-surface: #ffffff;
+  --ps-muted: #52624f;
+  --ps-yolk: #f4b928;
+  --ps-leaf: #5fa22a;
+  --ps-line: #d5dfc8;
+  --ps-scene: #d9ebf2;
+  --ps-hill: #7fb84a;
+  --ps-hill2: #4f8f2f;
+
+  background: var(--ps-bg);
+  color: var(--ps-ink);
+  font-family: "Nunito Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.6;
+}
+
+.ps *,
+.ps *::before,
+.ps *::after {
+  box-sizing: border-box;
+}
+
+.ps h1,
+.ps h3 {
+  font-family: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.ps-wrap {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 72px 24px;
+}
+
+.ps-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: 64px;
+  align-items: center;
+}
+
+/* Visual */
+.ps-visual {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.ps-egg {
+  aspect-ratio: 4 / 5;
+  border-radius: 50% 50% 48% 48% / 58% 58% 42% 42%;
+  overflow: hidden;
+  background: var(--ps-scene);
+  box-shadow: 0 0 0 10px var(--ps-yolk);
+}
+
+.ps-egg svg,
+.ps-egg img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.ps-badge {
+  position: absolute;
+  right: -8px;
+  bottom: 36px;
+  max-width: 190px;
+  padding: 12px 16px;
+  background: var(--ps-surface);
+  border: 2px solid var(--ps-ink);
+  border-radius: 18px;
+  box-shadow: 6px 6px 0 var(--ps-ink);
+}
+
+.ps-badge b {
+  display: block;
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.ps-badge span {
+  font-size: 0.85rem;
+  color: var(--ps-muted);
+}
+
+/* Copy */
+.ps-title {
+  max-width: 15ch;
+  font-size: clamp(2rem, 4.4vw, 3.2rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.ps-lead {
+  max-width: 44ch;
+  margin: 18px 0 32px;
+  font-size: 1.1rem;
+  color: var(--ps-muted);
+}
+
+.ps-points {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--ps-line);
+}
+
+.ps-points li {
+  display: flex;
+  gap: 18px;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--ps-line);
+}
+
+.ps-ico {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: var(--ps-yolk);
+  color: #14361f;
+}
+
+.ps-ico svg {
+  width: 24px;
+  height: 24px;
+}
+
+.ps-points h3 {
+  margin-bottom: 4px;
+  font-size: 1.2rem;
+}
+
+.ps-points p {
+  margin: 0;
+  font-size: 0.98rem;
+  color: var(--ps-muted);
+}
+
+/* Order box */
+.ps-order {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 24px;
+  margin-top: 32px;
+  padding: 20px 24px;
+  background: var(--ps-ink);
+  color: var(--ps-bg);
+  border-radius: 20px;
+}
+
+.ps-order-txt {
+  flex: 1 1 200px;
+}
+
+.ps-order small {
+  display: block;
+  font-size: 0.95rem;
+  opacity: 0.8;
+}
+
+.ps-num {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--ps-yolk);
+  text-decoration: none;
+}
+
+.ps-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 24px;
+  background: var(--ps-yolk);
+  color: #14361f;
+  border: 0;
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+
+.ps-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+}
+
+.ps-btn:disabled {
+  opacity: 0.7;
+  cursor: default;
+}
+
+.ps-btn:focus-visible,
+.ps-num:focus-visible {
+  outline: 3px solid var(--ps-leaf);
+  outline-offset: 3px;
+}
+
+.ps-msg {
+  width: 100%;
+  min-height: 1.4em;
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--ps-yolk);
+}
+
+/* Responsive */
+@media (max-width: 860px) {
+  .ps-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+  .ps-wrap {
+    padding: 48px 20px;
+  }
+  .ps-badge {
+    right: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ps-btn {
+    transition: none;
+  }
+}
