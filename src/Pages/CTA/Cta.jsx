@@ -1,7 +1,7 @@
 
 import React from "react";
 import { Link } from "react-router-dom";
-import "./cta.css";
+import "./Cta.css";
 
 const cta = ({ variant = "dark" }) => {
   return (
