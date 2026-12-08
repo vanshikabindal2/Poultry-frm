@@ -1,11 +1,18 @@
+
 @import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Roboto:wght@400;500&family=VT323&display=swap");
+
+/* ===============================
+   WHY CHOOSE US SECTION
+================================ */
 
 .wcu {
   position: relative;
+  width: 100%;
   background-size: cover;
   background-position: center;
+  background-repeat: no-repeat;
   color: #fff;
-  padding: 60px 0;
+  padding: 80px 0;
   overflow: hidden;
   font-family: "Roboto", sans-serif;
 }
@@ -13,49 +20,58 @@
 .wcu-overlay {
   position: absolute;
   inset: 0;
-  background: rgba(0, 0, 0, 0.55);
+  background: rgba(0, 0, 0, 0.58);
 }
 
 .wcu-container {
   position: relative;
   z-index: 1;
+  width: 100%;
   max-width: 1200px;
   margin: 0 auto;
-  padding: 0 24px;
+  padding: 0 30px;
+
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 40px;
+  gap: 60px;
+  box-sizing: border-box;
 }
 
-/* ---------- TEXT ---------- */
+/* ===============================
+   TEXT CONTENT
+================================ */
+
 .wcu-text {
   flex: 1;
-  max-width: 560px;
+  max-width: 580px;
+  min-width: 0;
 }
 
 .wcu-eyebrow {
   font-family: "VT323", monospace;
   font-size: 26px;
-  letter-spacing: 1px;
+  letter-spacing: 1.5px;
   color: #b5d36b;
-  margin: 0 0 4px;
+  margin: 0 0 10px;
   font-weight: 400;
 }
 
 .wcu-title {
   font-family: "Montserrat", sans-serif;
   font-weight: 800;
-  font-size: 48px;
-  line-height: 1.05;
+  font-size: clamp(30px, 3.5vw, 48px);
+  line-height: 1.15;
   margin: 0 0 24px;
   text-transform: uppercase;
+  overflow-wrap: break-word;
 }
 
 .wcu-desc {
-  font-size: 18px;
-  line-height: 1.6;
-  margin: 0 0 32px;
+  font-size: 17px;
+  line-height: 1.8;
+  margin: 0 0 25px;
+  color: #f1f1f1;
 }
 
 .wcu-list {
@@ -66,12 +82,13 @@
 
 .wcu-list-item {
   display: flex;
-  align-items: center;
-  gap: 10px;
+  align-items: flex-start;
+  gap: 12px;
   padding: 14px 0;
   font-size: 16px;
+  line-height: 1.6;
   color: #e6e6e6;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.55);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.35);
 }
 
 .wcu-list-item:last-child {
@@ -81,21 +98,28 @@
 .wcu-check {
   color: #7ac143;
   flex-shrink: 0;
+  margin-top: 3px;
 }
 
-/* ---------- IMAGE ---------- */
+/* ===============================
+   IMAGE CONTENT
+================================ */
+
 .wcu-image-wrap {
   position: relative;
   width: 360px;
+  max-width: 100%;
   flex-shrink: 0;
 }
 
 .wcu-image-card {
+  width: 100%;
   height: 520px;
-  border-radius: 40px;
+  border-radius: 35px;
   border: 3px solid #fff;
   overflow: hidden;
   background: #222;
+  box-sizing: border-box;
 }
 
 .wcu-image-card img {
@@ -108,28 +132,180 @@
 .wcu-badge {
   position: absolute;
   top: -18px;
-  left: -200px;
-  width: 260px;
+  left: -150px;
+  width: 240px;
+  max-width: 65%;
   z-index: 2;
+  height: auto;
+  object-fit: contain;
 }
 
-/* ---------- RESPONSIVE ---------- */
+/* ===============================
+   LARGE LAPTOP
+================================ */
+
+@media (max-width: 1200px) {
+  .wcu-container {
+    gap: 40px;
+  }
+
+  .wcu-text {
+    max-width: 520px;
+  }
+
+  .wcu-image-wrap {
+    width: 330px;
+  }
+
+  .wcu-image-card {
+    height: 480px;
+  }
+
+  .wcu-badge {
+    left: -110px;
+    width: 210px;
+  }
+}
+
+/* ===============================
+   TABLET
+================================ */
+
 @media (max-width: 900px) {
+  .wcu {
+    padding: 70px 0;
+  }
+
   .wcu-container {
     flex-direction: column;
-    align-items: flex-start;
+    align-items: center;
+    gap: 50px;
+    padding: 0 35px;
   }
+
+  .wcu-text {
+    width: 100%;
+    max-width: 650px;
+  }
+
   .wcu-title {
-    font-size: 36px;
+    font-size: 38px;
   }
+
+  .wcu-desc {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
   .wcu-image-wrap {
     width: 100%;
-    max-width: 360px;
-    margin: 40px auto 0;
+    max-width: 400px;
+    margin: 0 auto;
   }
+
+  .wcu-image-card {
+    height: 460px;
+  }
+
   .wcu-badge {
-    left: -10px;
-    top: -40px;
-    width: 180px;
+    left: -25px;
+    top: -35px;
+    width: 190px;
+  }
+}
+
+/* ===============================
+   MOBILE
+================================ */
+
+@media (max-width: 600px) {
+  .wcu {
+    padding: 55px 0;
+    background-position: center;
+  }
+
+  .wcu-container {
+    padding: 0 20px;
+    gap: 40px;
+  }
+
+  .wcu-eyebrow {
+    font-size: 23px;
+    margin-bottom: 8px;
+  }
+
+  .wcu-title {
+    font-size: 30px;
+    line-height: 1.2;
+    margin-bottom: 18px;
+  }
+
+  .wcu-desc {
+    font-size: 15px;
+    line-height: 1.75;
+    margin-bottom: 20px;
+  }
+
+  .wcu-list-item {
+    font-size: 14px;
+    padding: 12px 0;
+    gap: 10px;
+  }
+
+  .wcu-check {
+    width: 15px;
+    height: 15px;
+  }
+
+  .wcu-image-wrap {
+    width: 100%;
+    max-width: 340px;
+  }
+
+  .wcu-image-card {
+    height: 400px;
+    border-radius: 25px;
+    border-width: 2px;
+  }
+
+  .wcu-badge {
+    width: 155px;
+    left: -12px;
+    top: -25px;
+  }
+}
+
+/* ===============================
+   SMALL MOBILE
+================================ */
+
+@media (max-width: 380px) {
+  .wcu-container {
+    padding: 0 16px;
+  }
+
+  .wcu-title {
+    font-size: 26px;
+  }
+
+  .wcu-desc {
+    font-size: 14px;
+  }
+
+  .wcu-list-item {
+    font-size: 13px;
+  }
+
+  .wcu-image-wrap {
+    max-width: 290px;
+  }
+
+  .wcu-image-card {
+    height: 350px;
+  }
+
+  .wcu-badge {
+    width: 130px;
+    left: -8px;
   }
 }
