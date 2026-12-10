@@ -84,7 +84,7 @@ const Contact = () => {
             <div className="contact-map">
               <iframe
                 title="Google Map"
-                src="https://www.google.com/maps/place/Delhi,+India/@28.6442875,76.7635691,10z/data=!3m1!4b1!4m6!3m5!1s0x390cfd5b347eb62d:0x37205b715389640!8m2!3d28.7040592!4d77.1024902!16zL20vMDlmMDc?hl=en-GB&entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D"
+               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14005.057945689832!2d77.192916!3d28.651798350000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d029c5f402ed3%3A0x942174294c9dd946!2sKarol%20Bagh%2C%20New%20Delhi%2C%20Delhi!5e0!3m2!1sen!2sin!4v1796897240020!5m2!1sen!2sin"
                 loading="lazy"
                 allowFullScreen
               ></iframe>

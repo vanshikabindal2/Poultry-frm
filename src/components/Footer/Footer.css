@@ -5,147 +5,247 @@
   --leaf: #6ab023;
   --yellow: #f5c81b;
   --text: #555;
-  --bg: #f6f6f6;
 
   position: relative;
   overflow: hidden;
-  background: var(--bg);
-  padding: 100px 24px 90px;
   min-height: 410px;
+  padding: 100px 24px 90px;
+  background: #f6f6f6;
   font-family: "Sen", sans-serif;
 }
-.ft *, .ft *::before, .ft *::after { box-sizing: border-box; }
 
-/* ---------- wave ---------- */
-.ft__wave { position: absolute; top: 0; left: 0; width: 100%; height: 40px; overflow: hidden; pointer-events: none; }
-.ft__wave svg { width: 200%; height: 100%; display: block; animation: ft-wave 14s linear infinite; }
-@keyframes ft-wave { to { transform: translateX(-50%); } }
+.ft * { box-sizing: border-box; }
 
-/* ---------- layout ---------- */
+/* upar wali lehar */
+.ft__wave {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 40px;
+  overflow: hidden;
+  pointer-events: none;
+}
+.ft__wave svg {
+  display: block;
+  width: 200%;
+  height: 100%;
+  animation: waveMove 14s linear infinite;
+}
+
 .ft__inner {
   position: relative;
   z-index: 2;
-  max-width: 1190px;
-  margin: 0 auto;
   display: grid;
   grid-template-columns: 488px 264px 1fr;
   align-items: start;
+  max-width: 1190px;
+  margin: 0 auto;
 }
+
 .ft h4 {
   margin: 0 0 30px;
-  font-family: "Inter", sans-serif;
-  font-weight: 600;
-  font-size: 22px;
   color: var(--green);
+  font: 600 22px "Inter", sans-serif;
 }
 
-/* ---------- brand ---------- */
-.ft__logo { display: inline-flex; align-items: center; gap: 7px; text-decoration: none; margin-bottom: 28px; }
-.ft__logo svg { transition: transform 0.5s cubic-bezier(0.3, 1.6, 0.5, 1); }
+/* logo */
+.ft__logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 28px;
+  text-decoration: none;
+}
+.ft__logo svg { transition: transform 0.4s ease; }
 .ft__logo:hover svg { transform: rotate(-12deg) scale(1.1); }
-.ft__logo span { font-family: "Inter", sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.5px; color: var(--green); }
-.ft__brand p { margin: 0 0 24px; max-width: 425px; font-size: 17px; line-height: 1.8; color: var(--text); }
+.ft__logo span {
+  color: var(--green);
+  font: 700 26px "Inter", sans-serif;
+}
 
-.ft__social { display: flex; gap: 6px; }
+.ft__brand p {
+  max-width: 425px;
+  margin: 0 0 24px;
+  color: var(--text);
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* social icons */
+.ft__social { display: flex; gap: 8px; }
 .ft__social a {
-  width: 36px; height: 36px; border-radius: 50%;
-  display: grid; place-items: center;
-  background: var(--green); color: #fff;
-  transition: background 0.3s, color 0.3s, transform 0.35s cubic-bezier(0.3, 1.8, 0.5, 1);
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--green);
+  color: #fff;
 }
 .ft__social svg { width: 18px; height: 18px; }
-.ft__social a:hover { background: var(--yellow); color: var(--green); transform: translateY(-6px) rotate(-8deg); }
 
-/* ---------- links ---------- */
-.ft__links { list-style: none; margin: 0; padding: 0; }
+/* links */
+.ft__links { margin: 0; padding: 0; list-style: none; }
 .ft__links li { margin-bottom: 14px; }
 .ft__links a {
-  display: inline-flex; align-items: center; gap: 10px;
-  font-family: "Inter", sans-serif; font-weight: 700; font-size: 15px;
-  text-transform: uppercase; text-decoration: none; color: var(--green);
-  transition: transform 0.3s, color 0.3s;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--green);
+  font: 700 15px "Inter", sans-serif;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: 0.3s ease;
 }
-.ft__chev { width: 11px; height: 11px; color: var(--leaf); transition: transform 0.3s; }
-.ft__links a:hover { transform: translateX(8px); color: #3b7a1d; }
+.ft__links a:hover { color: #3b7a1d; transform: translateX(8px); }
+.ft__chev {
+  width: 11px;
+  height: 11px;
+  fill: none;
+  stroke: var(--leaf);
+  stroke-width: 3.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: 0.3s ease;
+}
 .ft__links a:hover .ft__chev { transform: translateX(3px); }
 
-/* ---------- newsletter ---------- */
-.ft__news p { margin: 0 0 24px; font-size: 17px; color: var(--text); }
-.ft__news form { display: flex; align-items: center; gap: 10px; position: relative; z-index: 3; }
+/* newsletter */
+.ft__news p { margin: 0 0 24px; color: var(--text); font-size: 17px; }
+.ft__news form { display: flex; align-items: center; gap: 10px; }
 .ft__news input {
-  width: 311px; height: 48px; padding: 0 17px;
-  font: 400 16px "Sen", sans-serif; color: var(--green);
-  background: transparent; border: 1px solid #ddd; border-radius: 6px; outline: none;
-  transition: border-color 0.3s, box-shadow 0.3s, background 0.3s;
+  width: 240px;
+  min-width: 0;
+  height: 44px;
+  padding: 0 17px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+  background: #fff; /* solid, taaki peeche ka ghar na dikhe */
+  color: var(--green);
+  font: 400 16px "Sen", sans-serif;
+  transition: 0.3s ease;
 }
 .ft__news input::placeholder { color: #8a8a8a; }
-.ft__news input:focus { border-color: var(--leaf); background: #fff; box-shadow: 0 0 0 4px rgba(106, 176, 35, 0.18); }
+.ft__news input:focus {
+  border-color: var(--leaf);
+  box-shadow: 0 0 0 4px rgba(106, 176, 35, 0.18);
+}
 .ft__news button {
-  position: relative; overflow: hidden;
-  height: 55px; padding: 0 33px;
-  font: 700 15px "Inter", sans-serif; color: var(--green);
-  background: var(--yellow); border: 0; border-radius: 30px; cursor: pointer;
-  transition: transform 0.3s, box-shadow 0.3s;
+  height: 44px;
+  padding: 0 24px;
+  border: none;
+  border-radius: 30px;
+  background: var(--yellow);
+  color: var(--green);
+  font: 700 15px "Inter", sans-serif;
+  cursor: pointer;
+  transition: 0.3s ease;
 }
-.ft__news button::after {
-  content: ""; position: absolute; top: 0; left: -60%; width: 40%; height: 100%;
-  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.6), transparent);
-  transform: skewX(-20deg); transition: left 0.6s;
+.ft__news button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(245, 200, 27, 0.45);
 }
-.ft__news button:hover { transform: translateY(-3px); box-shadow: 0 8px 18px rgba(245, 200, 27, 0.45); }
-.ft__news button:hover::after { left: 130%; }
-.ft__news button:active { transform: translateY(0) scale(0.97); }
+.ft__news button:active { transform: scale(0.97); }
 
-/* ---------- hill + house ---------- */
+/* farm illustration - size chhota rakha hai taaki form ke upar na aaye */
 .ft__hill {
-  position: absolute; right: 0; bottom: 0; z-index: 1;
-  width: min(640px, 48vw); height: auto; pointer-events: none;
-  transform: translateX(80px); opacity: 0;
-  transition: transform 1.2s cubic-bezier(0.2, 0.8, 0.2, 1) 0.3s, opacity 1s 0.3s;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+  width: min(520px, 36vw);
+  height: auto;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateX(80px);
+  transition: transform 1.2s ease, opacity 1s ease;
 }
-.ft.is-in .ft__hill { transform: none; opacity: 1; }
-.ft__house { transform-origin: 50% 100%; transform-box: fill-box; animation: ft-house 6s ease-in-out infinite; }
-@keyframes ft-house { 50% { transform: translateY(-1.5px); } }
-.ft__smoke circle { opacity: 0; animation: ft-smoke 4.5s ease-out infinite; }
+.ft.is-in .ft__hill { opacity: 1; transform: none; }
+
+.ft__house {
+  transform-box: fill-box;
+  transform-origin: center bottom;
+  animation: houseMove 6s ease-in-out infinite;
+}
+
+.ft__smoke circle { opacity: 0; animation: smokeMove 4.5s ease-out infinite; }
 .ft__smoke circle:nth-child(2) { animation-delay: 1.5s; }
 .ft__smoke circle:nth-child(3) { animation-delay: 3s; }
-@keyframes ft-smoke {
+
+.ft__grass path {
+  transform-box: fill-box;
+  transform-origin: bottom;
+  animation: grassMove 3s ease-in-out infinite;
+}
+.ft__grass path:nth-child(2) { animation-delay: 0.7s; }
+.ft__grass path:nth-child(3) { animation-delay: 1.4s; }
+
+@keyframes waveMove { to { transform: translateX(-50%); } }
+@keyframes houseMove { 50% { transform: translateY(-1.5px); } }
+@keyframes grassMove { 50% { transform: skewX(9deg); } }
+@keyframes smokeMove {
   0% { opacity: 0; transform: translate(0, 0) scale(0.6); }
   20% { opacity: 0.8; }
   100% { opacity: 0; transform: translate(16px, -38px) scale(2.2); }
 }
-.ft__grass path { transform-box: fill-box; transform-origin: 50% 100%; animation: ft-sway 3s ease-in-out infinite; }
-.ft__grass path:nth-child(2) { animation-delay: 0.7s; }
-.ft__grass path:nth-child(3) { animation-delay: 1.4s; }
-@keyframes ft-sway { 50% { transform: skewX(9deg); } }
 
-/* ---------- entrance animation (stagger) ---------- */
+/* scroll karne par entry */
 .ft__col,
 .ft__links li,
 .ft__social a {
   opacity: 0;
   transform: translateY(28px);
-  transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1);
+  transition: opacity 0.7s ease, transform 0.7s ease;
 }
-.ft.is-in .ft__col { opacity: 1; transform: none; transition-delay: calc(var(--i) * 0.18s + 0.1s); }
-.ft.is-in .ft__links li { opacity: 1; transform: none; transition-delay: calc(0.35s + var(--k) * 0.08s); }
-.ft.is-in .ft__social a { opacity: 1; transform: none; transition-delay: calc(0.5s + var(--k) * 0.1s); }
-/* hover must stay fast after the entrance finishes */
-.ft.is-in .ft__social a:hover { transition-delay: 0s; }
+.ft.is-in .ft__col,
+.ft.is-in .ft__links li,
+.ft.is-in .ft__social a {
+  opacity: 1;
+  transform: none;
+}
+.ft.is-in .ft__col { transition-delay: calc(var(--i) * 0.18s + 0.1s); }
+.ft.is-in .ft__links li { transition-delay: calc(0.35s + var(--k) * 0.08s); }
+.ft.is-in .ft__social a { transition-delay: calc(0.5s + var(--k) * 0.1s); }
+.ft.is-in .ft__social a:hover {
+  background: var(--yellow);
+  color: var(--green);
+  transform: translateY(-6px);
+  transition-delay: 0s;
+}
 
-/* ---------- responsive ---------- */
+/* tablet */
 @media (max-width: 1100px) {
+  .ft { padding-bottom: 170px; }
   .ft__inner { grid-template-columns: 1fr 1fr; row-gap: 50px; }
   .ft__news { grid-column: 1 / -1; }
 }
+
+/* mobile */
 @media (max-width: 640px) {
-  .ft { padding: 90px 20px 220px; }
-  .ft__inner { grid-template-columns: 1fr; }
+  .ft {
+  padding: 90px 20px calc(31vw + 12px);  /* pehle 220px tha */
+}
+  .ft__inner { grid-template-columns: 1fr; gap: 35px; }
+  .ft__news { grid-column: auto; }
   .ft__news form { flex-direction: column; align-items: stretch; }
   .ft__news input { width: 100%; }
+  .ft__news button { width: fit-content; }
   .ft__hill { width: 100%; }
 }
+
+@media (max-width: 380px) {
+  .ft { padding-left: 15px; padding-right: 15px; }
+  .ft__logo span { font-size: 23px; }
+  .ft__brand p,
+  .ft__news p { font-size: 15px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .ft *, .ft *::before, .ft *::after { animation: none !important; transition: none !important; }
-  .ft__col, .ft__links li, .ft__social a, .ft__hill { opacity: 1; transform: none; }
+  .ft * { animation: none !important; transition: none !important; }
+  .ft__col,
+  .ft__links li,
+  .ft__social a,
+  .ft__hill { opacity: 1; transform: none; }
 }
