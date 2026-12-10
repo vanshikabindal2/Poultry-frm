@@ -2,12 +2,11 @@ import { useEffect, useRef, useState } from "react";
 import "./Footer.css";
 
 const links = [
-  { label: "Home", href: "#" },
-  { label: "About Us", href: "#" },
-  { label: "Contact Us", href: "#" },
-  { label: "Testimonials", href: "#" },
-  { label: "FAQ", href: "#" },
-  { label: "Services", href: "#" },
+  { label: "Home", href: "/home" },
+  { label: "About Us", href: "/about" },
+  { label: "Product", href: "/products" },
+   { label: "Contact Us", href: "/contact" },
+ 
 ];
 
 const icons = {
