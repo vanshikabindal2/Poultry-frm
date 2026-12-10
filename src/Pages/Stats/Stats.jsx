@@ -7,7 +7,7 @@ gsap.registerPlugin(ScrollTrigger);
 
 const STATS = [
   { target: 46, suffix: "k", label: "Areas" },
-  { target: 35, suffix: "+", label: "Experience" },
+  { target: 8, suffix: "+", label: "Experience" },
   { target: 30, suffix: "T", label: "Products" },
   { target: 10, suffix: "K", label: "Customers" },
 ];

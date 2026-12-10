@@ -9,11 +9,11 @@ const MENU = [
   {
     label: "Products",
     href: "/products",
-    sub: [
-      { label: "Fresh Eggs", href: "/products/fresh-eggs" },
-      { label: "Organic Chicken", href: "/products/organic-chicken" },
-      { label: "Poultry Feed", href: "/products/poultry-feed" },
-    ],
+    // sub: [
+    //   { label: "Fresh Eggs", href: "/products/fresh-eggs" },
+    //   { label: "Organic Chicken", href: "/products/organic-chicken" },
+    //   { label: "Poultry Feed", href: "/products/poultry-feed" },
+    // ],
   },
   { label: "Contact us", href: "/contact" },
 ];
