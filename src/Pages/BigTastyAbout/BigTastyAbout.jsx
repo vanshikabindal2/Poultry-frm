@@ -41,7 +41,7 @@ export default function BigTastyAbout() {
           ))}
         </ul>
 
-        <a href="#products" className="bigtasty-btn bigtasty-reveal bigtasty-d6">
+        <a href="/products" className="bigtasty-btn bigtasty-reveal bigtasty-d6">
           See our products
         </a>
       </div>

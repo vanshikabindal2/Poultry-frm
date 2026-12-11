@@ -5,7 +5,8 @@
   position: relative;
   overflow: hidden;
   background: #FAFAF4;
-  padding: 65px 5% 100px;
+  /* padding: 65px 5% 100px; */
+  padding: 60px 5% 50px;
   font-family: 'Poppins', sans-serif;
   box-sizing: border-box;
 }

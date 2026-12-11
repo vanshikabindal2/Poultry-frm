@@ -1,32 +1,4 @@
-// import "./About.css";
 
-
-// export default function AboutBanner() {
-//   return (
-//     <>
-//     <section className="about-banner">
-//       <div
-//         className="about-banner__bg"
-//         style={{ backgroundImage: `url(${'https://images.pexels.com/photos/35377864/pexels-photo-35377864.jpeg'})` }}
-//       />
-//       <div className="about-banner__overlay" />
-
-//       {/* Title + breadcrumb */}
-//       <div className="about-banner__content">
-//         <h1 className="about-banner__title">About Us</h1>
-
-//         <nav className="about-banner__crumbs" aria-label="Breadcrumb">
-//           <a href="/">Home</a>
-//           <span>About Us</span>
-//         </nav>
-//       </div>
-//     </section>
-//     <section>
-
-//     </section>
-//     </>
-//   );
-// }
 
 import { useEffect, useRef, useState } from "react";
 import "./About.css";

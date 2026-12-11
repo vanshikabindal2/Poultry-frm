@@ -6,7 +6,8 @@
   --bigtasty-yellow: #f7cf1f;
   max-width: 1200px;
   margin: 0 auto;
-  padding: 70px 24px;
+  /* padding: 70px 24px; */
+    padding: 0 20px 56px;
   display: grid;
   grid-template-columns: 1.1fr 1fr;
   gap: 40px;

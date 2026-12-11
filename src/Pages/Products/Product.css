@@ -15,13 +15,13 @@
 }
 .rpf * { box-sizing: border-box; }
 
-/* ===== Banner ===== */
+/* ===== Banner (About page jitni height) ===== */
 .rpf-hero {
   position: relative;
   display: flex;
   align-items: center;
   width: 100%;
-  min-height: calc(var(--header-h) + 260px);
+  min-height: 420px;
   padding-top: var(--header-h);
   overflow: hidden;
   background: var(--dark-green);
@@ -213,7 +213,6 @@
 /* ===== Tablet: image upar, text neeche ===== */
 @media (max-width: 768px) {
   .rpf { --header-h: 80px; }
-  .rpf-hero { min-height: calc(var(--header-h) + 200px); }
   .rpf-products { gap: 18px; }
   .rpf-card { flex-direction: column; gap: 14px; }
   .rpf-card-img { flex: none; height: 220px; min-height: 220px; }
@@ -222,7 +221,7 @@
 /* ===== Mobile: ek column ===== */
 @media (max-width: 600px) {
   .rpf { --header-h: 70px; }
-  .rpf-hero { min-height: calc(var(--header-h) + 160px); }
+  .rpf-hero { min-height: 300px; }
   .rpf-hero-overlay { background: rgba(5, 25, 8, 0.68); }
   .rpf-hero-content { padding: 24px 20px; }
   .rpf-products { grid-template-columns: 1fr; padding: 25px 18px 35px; }
