@@ -3,11 +3,9 @@ import "./OurService.css";
 
 // Apni images import karo ya public folder ka path do
 const services = [
-  { img: "https://images.pexels.com/photos/40494586/pexels-photo-40494586.jpeg", title: "The Best Poultry", text: "We adhere to strict biosecurity measures to safeguard our flock.", link: "#" },
-  { img: "https://html.ditsolution.net/buddy/assets/images/home_one/service03.png", title: "Chicken Quality", text: "We adhere to strict biosecurity measures to safeguard our flock.", link: "#" },
-  { img: "https://html.ditsolution.net/buddy/assets/images/home_one/case2.png", title: "Chicken best", text: "We adhere to strict biosecurity measures to safeguard our flock.", link: "#" },
-  { img: "https://html.ditsolution.net/buddy/assets/images/home_one/case4.png", title: "Fresh Eggs", text: "Daily collected, graded and packed with care for freshness.", link: "#" },
-  { img: "https://html.ditsolution.net/buddy/assets/images/home_one/About-img.png", title: "Healthy Feed", text: "Balanced nutrition at every stage from hatch to harvest.", link: "#" },
+  { img: "https://html.ditsolution.net/buddy/assets/images/home_one/case2.png", title: "Chick's", text: "The Parrot Beak Chick is a rare breed known for its curved beak, sturdy build, and vibrant appearance.", link: "#" },
+  { img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3-o8jpdSIb_D3ly6SprNsBxabfYcg5773tRGlbzL1Nyf32Y-NC3ULJy6C&s=10", title: "Aseel", text: "The Aseel Chick is a unique breed admired for its royal stance, strength, muscular build, and bold appearance.", link: "#" },
+  { img: "https://media.istockphoto.com/id/2201929296/photo/a-bright-colorful-cockerel-runs-across-a-meadow-movement-agriculture-and-farming.jpg?s=612x612&w=0&k=20&c=a_UKSSKb3lMquyJaA6geR2CfG_6T2IlQz3UN9OLePNg=", title: "Hen", text: "The Hen is known for its gentle nature, healthy build, natural beauty, and excellent egg-laying qualities.", link: "#" },
 ];
 
 const AUTOPLAY_MS = 3000;
@@ -92,7 +90,7 @@ export default function OurService() {
         <div className="service__head">
           <div>
             <div className="service__tag">Our Service</div>
-            <h2 className="service__title">Hatch to Harvest for Best Poultry Products</h2>
+            <h2 className="service__title">Chicks , Assel, Hen</h2>
           </div>
 
           <div className="service__arrows">

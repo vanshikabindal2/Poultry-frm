@@ -8,8 +8,7 @@ import OurService from "../OurServices/OurService";
 import OurProduct from "../OurProduct/OurProduct";
 import Testimonial from "../Testimonial/Testimonial";
 import Cta from "../CTA/Cta";
-
-// image ko chhota karke mangwate hai taaki page jaldi khule
+import Gallery from '../Gallery/Gallery'
 const SIZE = "?auto=compress&cs=tinysrgb&w=1200";
 
 const slides = [
@@ -119,6 +118,7 @@ export default function Home() {
       <Provide />
       <Features />
       <Stats />
+      <Gallery/>
       <OurService />
       <OurProduct />
       <Testimonial />

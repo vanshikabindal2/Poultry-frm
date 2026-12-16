@@ -1,7 +1,7 @@
 import { useState } from "react";
 import "./WePriotize.css";
 // Real photo (Pexels). Apni photo lagani ho toh bas ye link badlo
-const myImage = "https://images.pexels.com/photos/17012269/pexels-photo-17012269/free-photo-of-portrait-of-a-hen.jpeg?auto=compress&cs=tinysrgb&w=1200";
+const myImage = "https://ars.els-cdn.com/content/image/1-s2.0-S0032579119314014-gr4.jpg";
 
 const POINTS = [
   {
@@ -52,7 +52,7 @@ export default function WePriotize({ phone = "+1 (123) 456-7890" }) {
         <div>
           <h1 className="ps-title">Healthy poultry, raised with family care</h1>
           <p className="ps-lead">
-            Every bird on our farm gets clean air, daylight and space to move. That is why our meat and eggs taste the way they should.
+           We offer healthy Chicks, quality Aseel breeds, and well-raised Hens, cared for with attention, hygiene, and love.
           </p>
 
           <ul className="ps-points">

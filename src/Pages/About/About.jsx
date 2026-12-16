@@ -5,22 +5,20 @@ import "./About.css";
 import BigTastyAbout from "../BigTastyAbout/BigTastyAbout";
 import Features from "../Features/Features";
 import WhyChooseUs from "../WhyChooseUs/WhyChooseUs";
-
+import aboutbanner from '../../assets/aboutbanner.png'
 const SLIDES = [
-  "https://images.pexels.com/photos/6294106/pexels-photo-6294106.jpeg",
+  "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrlCAMax-ZS-GV_SinxSa5nEWZzLFu94HmvYgCcQN3ayApK7Fb4-CYq_o&s=10",
   "https://images.pexels.com/photos/4911710/pexels-photo-4911710.jpeg",
-  "https://images.pexels.com/photos/4911776/pexels-photo-4911776.jpeg",
   "https://images.pexels.com/photos/4911779/pexels-photo-4911779.jpeg",
 ];
-// Left wali BADI image ke slides
 const BIG_SLIDES = [
-  "https://images.pexels.com/photos/30654338/pexels-photo-30654338.jpeg",
+   "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfg8gpxT7hJ94PGN1eyc8TlzoWY8ik5ov4CavI8B1caw&s=10",
   "https://images.pexels.com/photos/7798621/pexels-photo-7798621.jpeg",
   "https://images.pexels.com/photos/4911704/pexels-photo-4911704.jpeg",
 ];
-// "22 Years Experience" box ke background slides
+
 const EXP_SLIDES = [
-  "https://images.pexels.com/photos/6420/metal-easter-eggs-basket.jpg",
+  "https://static.vecteezy.com/system/resources/thumbnails/078/113/332/small/adorable-fluffy-yellow-baby-chicks-free-photo.jpg",
   
 ];
 const SLIDE_DELAY = 4000; // ms (beech wali image)
@@ -141,7 +139,7 @@ function AboutIntro() {
             className="about-intro__title about-intro__reveal"
             style={{ "--d": "200ms" }}
           >
-            Welcome to Our Poultry And Egg Farm.
+            Welcome to Our Assel,Hen, Chicks Poultry Farm .
           </h2>
 
           <p
@@ -205,7 +203,7 @@ export default function AboutBanner() {
         <div
           className="about-banner__bg"
           style={{
-            backgroundImage: `url(${"https://images.pexels.com/photos/35377864/pexels-photo-35377864.jpeg"})`,
+            backgroundImage: `url(${aboutbanner})`,
           }}
         />
         <div className="about-banner__overlay" />

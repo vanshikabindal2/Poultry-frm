@@ -8,13 +8,13 @@ gsap.registerPlugin(ScrollTrigger);
 /* ====== Reviews: naya review chahiye to bas yahan object add karo ====== */
 const reviews = [
   {
-    text: "Lorem Ipsum is simply dummy text of the printing and type setting industry. Lorem Ipsum has been the industry's post standard dummy text ever since the",
-    name: "Firdous Moh",
+    text: "Healthy and active hens raised with proper care, clean surroundings, and quality feed. Excellent farm service and truly satisfying poultry quality.",
+    name: "Sangam Singh",
     role: "Partner",
     avatar: "https://t3.ftcdn.net/jpg/06/07/84/82/360_F_607848231_w5iFN4tMmtI2woJjMh7Q8mGvgARnzHgQ.jpg",
   },
   {
-    text: "Fresh eggs every morning and the birds are clearly well looked after. Delivery is always on time and the quality never drops.",
+    text: "Amazing Aseel breed with a strong body, beautiful appearance, and excellent health. Very happy with the quality",
     name: "Rahul Verma",
     role: "Customer",
     avatar: "https://t3.ftcdn.net/jpg/19/43/61/78/360_F_1943617882_OtI32xAnfk7LmKkX6I24Rltm54eYJIKs.jpg",
@@ -32,12 +32,12 @@ const photos = [
   "https://plus.unsplash.com/premium_photo-1661846554697-5455ec0812f2?q=80&w=1167&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
   "https://images.pexels.com/photos/17765441/pexels-photo-17765441.jpeg",
   "https://images.pexels.com/photos/41342664/pexels-photo-41342664.jpeg",
-  "https://images.unsplash.com/photo-1648141499246-97a0eb56c2fd?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+  "https://modernpoultry.media/wp-content/uploads/2024/10/MPweb_US018_1382830632.jpeg",
   "https://images.unsplash.com/photo-1541329444622-e85b1a8980df?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
   "https://images.pexels.com/photos/9264906/pexels-photo-9264906.jpeg",
   "https://images.unsplash.com/photo-1758589421265-6396816c178c?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
   "https://images.unsplash.com/photo-1441122456239-401e92b73c65?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
-  "https://images.pexels.com/photos/20496286/pexels-photo-20496286.jpeg",
+  "https://www.kalmbachfeeds.com/cdn/shop/articles/rooster_and_chicken_047a9a91-e2c0-4cf7-8e38-a993e34829e4.jpg?v=1755102906",
 ];
 
 export default function Testimonial() {

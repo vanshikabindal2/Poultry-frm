@@ -7,29 +7,28 @@ import "./OurProduct.css";
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
 const products = [
-  {
-    icon: "🥚",
-    title: "Egg",
-    description: "Our eggs are 100% organic, farm fresh.",
-  },
-  {
+
+   {
     icon: "🐣",
     title: "Chicks",
     description:
-      "We distribute our chicks to our farms only after 21 days of incubation to ensure they are healthy.",
+      "The Parrot Beak Chick is a rare, striking breed, recognized for its distinct curved beak, sturdy build, and potential for vibrant plumage and spirited temperament.",
   },
   {
-    icon: "🌾",
-    title: "Feed",
+    icon: "🐓",
+    title: "Assel",
     description:
-      "No chemicals whatsoever are included in the feed that we give to our farm animals so that their products are 100% farm fresh and organic.",
+      "The Parrot Beak Long tail Aseel is a remarkable breed of game fowl known for its distinct parrot-like curved beak and elegantly long tail feathers.",
   },
-  {
-    icon: "🍗",
-    title: "Processed Meat",
+   {
+   icon: "🐔",
+title: "Hen",
+    
     description:
-      "Our processed meat contains salt and other permitted preservatives that greatly enhance their shelf life. They also contain probiotics to aid in digestion.",
+      "The Parrot Beak Hen is a unique poultry breed, known for its distinct curved beak, elegant appearance, robust build, and spirited yet graceful demeanor.",
   },
+ 
+ 
 ];
 
 const OurProduct = () => {
