@@ -5,9 +5,11 @@ import About from "./Pages/About/About";
 import Footer from "./components/Footer/Footer";
 import Contact from "./Pages/ContactUS/Contact";
 import Product from "./Pages/Products/Product";
+import ScrollToTop from "./components/ScrollToTop/ScrollToTop";
 function App() {
   return (
     <BrowserRouter>
+    <ScrollToTop/>
       <Navbar />
 
       <Routes>
