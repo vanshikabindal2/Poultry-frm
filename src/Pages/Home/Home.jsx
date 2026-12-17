@@ -15,10 +15,10 @@ const slides = [
   {
     image: "https://images.pexels.com/photos/19972937/pexels-photo-19972937.jpeg",
     kicker: "No antibiotics, no growth stimulants!",
-    title: "Fresh eggs for you every day!",
-    text: "From farm to table, our eggs are simply incredible.",
+    title:"Healthy Aseel birds for you every day!",
+    text: "Pure Aseel breed, raised with care and love.",
     btn: "Contact us",
-    link: "#contact",
+    link: "/contact",
   },
   {
     image: "https://images.pexels.com/photos/11350102/pexels-photo-11350102.jpeg",
@@ -26,7 +26,7 @@ const slides = [
     title: "Healthy hens, happy farm",
     text: "Our birds roam in open space with clean water and natural feed, every single day.",
     btn: "About us",
-    link: "#about",
+    link: "/about",
   },
   {
     image: "https://images.pexels.com/photos/35877058/pexels-photo-35877058.jpeg",
@@ -34,7 +34,7 @@ const slides = [
     title: "Farm-fresh poultry, delivered with care",
     text: "Clean farms, honest feed and fast delivery, so your family always gets the best.",
     btn: "Our products",
-    link: "#products",
+    link: "/products",
   },
 ];
 

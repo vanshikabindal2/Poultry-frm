@@ -5,7 +5,7 @@ const myImage = "https://ars.els-cdn.com/content/image/1-s2.0-S0032579119314014-
 
 const POINTS = [
   {
-    title: "Modern, bright barns",
+    title: "Modern, clean poultry farms",
     text: "Clean, well-ventilated barns with daylight and temperature control give every bird comfort.",
     icon: (
       <>
@@ -15,8 +15,8 @@ const POINTS = [
     ),
   },
   {
-    title: "Fresh, quality eggs",
-    text: "Collected daily and graded by hand, so what reaches you is always fresh.",
+   title: "Pure Aseel Breed",
+text: "Healthy Aseel birds, carefully raised with proper care and attention.",
     icon: <path d="M12 3c4 0 7 5 7 9a7 7 0 0 1-14 0c0-4 3-9 7-9z" />,
   },
   {
@@ -50,7 +50,7 @@ export default function WePriotize({ phone = "+1 (123) 456-7890" }) {
         </div>
 
         <div>
-          <h1 className="ps-title">Healthy poultry, raised with family care</h1>
+          <h1 className="ps-title">Healthy Aseel birds, raised with family care.</h1>
           <p className="ps-lead">
            We offer healthy Chicks, quality Aseel breeds, and well-raised Hens, cared for with attention, hygiene, and love.
           </p>
