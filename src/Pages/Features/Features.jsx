@@ -55,7 +55,6 @@ const features = [
   },
 ];
 
-// Upar aur neeche ka brush jaisa wavy edge
 function Wave({ position }) {
   return (
     <svg

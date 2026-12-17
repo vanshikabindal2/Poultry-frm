@@ -191,7 +191,7 @@
   100% { opacity: 0; transform: translate(16px, -38px) scale(2.2); }
 }
 
-/* scroll karne par entry */
+
 .ft__col,
 .ft__links li,
 .ft__social a {
@@ -222,10 +222,10 @@
   .ft__news { grid-column: 1 / -1; }
 }
 
-/* mobile */
+
 @media (max-width: 640px) {
   .ft {
-  padding: 90px 20px calc(31vw + 12px);  /* pehle 220px tha */
+  padding: 90px 20px calc(31vw + 12px);  
 }
   .ft__inner { grid-template-columns: 1fr; gap: 35px; }
   .ft__news { grid-column: auto; }

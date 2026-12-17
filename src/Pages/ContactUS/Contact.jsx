@@ -62,18 +62,20 @@ const Contact = () => {
             <h3>GET IN TOUCH</h3>
 
             <div className="contact-socials">
-              <a href="#" aria-label="Facebook">f</a>
-              <a href="#" aria-label="Twitter">♥</a>
-              <a href="#" aria-label="YouTube">▶</a>
+              {/* <a href="#" aria-label="Facebook">f</a>
+              <a href="#" aria-label="Twitter">♥</a> */}
+              <a href="https://www.youtube.com/@jojocherukode9810" aria-label="YouTube">▶</a>
             </div>
 
             <div className="contact-details">
               <p>
-                <span>☎</span> +91 98765 43210
+                <span>☎</span> +91 9871782194
               </p>
 
               <p>
-                <span>📍</span> Your Farm Address, India
+                <span>📍</span>JOJO CG
+Cherukode Kalam, Nemmeni post, Kollengode, Palakkad,  Kerala 678506
+
               </p>
 
               <p>

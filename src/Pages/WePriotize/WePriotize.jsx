@@ -32,7 +32,7 @@ text: "Healthy Aseel birds, carefully raised with proper care and attention.",
   },
 ];
 
-export default function WePriotize({ phone = "+1 (123) 456-7890" }) {
+export default function WePriotize({ phone = "+91 9871782194" }) {
   const [sent, setSent] = useState(false);
   const tel = "tel:" + phone.replace(/[^\d+]/g, "");
 
