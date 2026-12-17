@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import "./Footer.css";
 
 const links = [
-  { label: "Home", href: "/home" },
+  { label: "Home", href: "/" },
   { label: "About Us", href: "/about" },
   { label: "Product", href: "/products" },
   { label: "Contact Us", href: "/contact" },
